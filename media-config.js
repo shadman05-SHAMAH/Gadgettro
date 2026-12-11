@@ -1,15 +1,15 @@
-/* Optional paths are currently blank, so the built-in art remains visible.
-   Keep the slot keys stable; the future admin/backend will provide these URLs. */
+/* Product and category image paths stay centralized here for future admin editing.
+   Leave a slot blank to keep its built-in SVG fallback. */
 window.GADGETTRO_IMAGE_SOURCES = {
   categories: {
-    electronics: "",      // images/categories/electronics.webp
-    "kitchen-home": "",  // images/categories/kitchen-home.webp
-    "daily-gadgets": ""  // images/categories/daily-gadgets.webp
+    electronics: "assets/products/coffee-frother.jpeg",
+    "kitchen-home": "assets/products/prestige-mukti-multi-cooker.jpeg",
+    "daily-gadgets": "assets/products/kitchen-gloves.jpeg"
   },
   products: {
-    "coffee-frother": "",             // images/products/coffee-frother.webp
-    "prestige-mukti": "",             // images/products/prestige-mukti.webp
-    "kitchen-apron": "",              // images/products/kitchen-apron.webp
-    "long-handled-gloves": ""         // images/products/long-handled-gloves.webp
+    "coffee-frother": "assets/products/coffee-frother.jpeg",
+    "prestige-mukti": "assets/products/prestige-mukti-multi-cooker.jpeg",
+    "kitchen-apron": "assets/products/kitchen-apron.jpeg",
+    "long-handled-gloves": "assets/products/kitchen-gloves.jpeg"
   }
 };
