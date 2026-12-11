@@ -96,6 +96,7 @@ $(".header .icon-link").setAttribute("title",t("accountHelp"));
 const siteHeader=$(".header"),updateHeaderSurface=()=>siteHeader.classList.toggle("is-scrolled",window.scrollY>40);
 window.addEventListener("scroll",updateHeaderSurface,{passive:true});updateHeaderSurface();
 renderProducts();updateCart();applyImageSources(document);
+const heroFilm=$(".brand-film");if(heroFilm){heroFilm.muted=true;const startHeroFilm=()=>{const playback=heroFilm.play();if(playback&&typeof playback.catch==="function")playback.catch(()=>{});};if(heroFilm.readyState>=2)startHeroFilm();else heroFilm.addEventListener("loadeddata",startHeroFilm,{once:true});}
 
 if("IntersectionObserver"in window&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}}),{threshold:.12});$$(".category-section,.shop-section,.about-section,.closing").forEach(el=>{el.classList.add("reveal");observer.observe(el);});}
 
